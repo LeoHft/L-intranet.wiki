@@ -13,7 +13,7 @@ Les utilisateurs peuvent se connecter avec le compte crée par l’admin et voir
 <img width="1255" height="399" alt="category" src="https://github.com/user-attachments/assets/c705c0f7-dd3b-4f56-9890-1ccf992bbd18" />
 <img width="1252" height="390" alt="status" src="https://github.com/user-attachments/assets/a5d38959-8910-46d9-a12d-b0d8e58f5700" />
 <img width="1252" height="404" alt="Users" src="https://github.com/user-attachments/assets/69c1350c-1231-47b3-a7f3-74d660360aa0" />
-<img width="1233" height="870" alt="profile" src="https://github.com/user-attachments/assets/f94585c3-0c87-47e6-be9f-e5685beeb0b9" />
+<img alt="profile" src="https://github.com/user-attachments/assets/f94585c3-0c87-47e6-be9f-e5685beeb0b9" />
 
 
 # Ensemble des composants et versions utilisées : 
