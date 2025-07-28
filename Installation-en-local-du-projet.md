@@ -6,6 +6,9 @@
 ### Si vous êtes sur Linux : 
 Transformez le fichier configure.sh en exécutable : `chmod +x .\configure.sh` puis exécutez le : `.\configure.sh`
 
+Puis suivez simplement les instructions du script de configuration
+
+
 ### Si vous êtes sur Windows : 
 Exécutez le fichier `configure.ps1`
 
