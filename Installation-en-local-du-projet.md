@@ -16,7 +16,10 @@ Puis suivez simplement les instructions du script de configuration
 
 ## Informations : 
 Le JWT:SECRET qui est la chaine de caractère permettant de chiffrer les token JWT est regénéré à chaque recréation de l'image backend. 
+
 Le mot de passe de la base de donnée est regénéré aléatoirement à chaque configuration du projet via le ./configure.sh ou ./configure.ps1
+
+URL pour tester le backend : `https://localhost:8443/api/test`
 
 ## Accès à la page web : 
 ### Si vous êtes en mode dev : 
