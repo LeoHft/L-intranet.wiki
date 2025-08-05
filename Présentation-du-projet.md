@@ -55,3 +55,5 @@ Les utilisateurs peuvent se connecter via le compte créé par l’admin et voir
 `lucide-react` en `v0.525.0`
 
 `motion` en `v12.23.1`
+
+`recharts` en `3.1.0` 
