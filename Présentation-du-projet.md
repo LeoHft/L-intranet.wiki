@@ -1,15 +1,3 @@
-# Quel est le but de cette application ?
-L'Intranet permet aux utilisateurs hébergeant des services chez eux, sur leur serveur, de regrouper l'accès à tous leurs services en un seul endroit, comme un tableau de bord (dashboard).
-Il propose également des fonctionnalités supplémentaires : l’admin peut ajouter des utilisateurs et leur attribuer l’accès à certaines applications uniquement, selon ses préférences.
-Il peut aussi ajouter des catégories, des services, des statuts et des utilisateurs, le tout dans une base de données MariaDB entièrement modulable.
-L’Intranet permet d’attribuer à chaque service un lien local et un lien externe, une description, ainsi que des catégories et des statuts.
-De plus, l’admin peut consulter les statistiques d’accès à chaque service, par utilisateur, par lien et par date.
-Les utilisateurs peuvent se connecter via le compte créé par l’admin et voir les services auxquels ils ont accès, le tout sur une interface épurée intégrant plusieurs animations.
-
-Il existe 2 branches que vous pouvez utiliser : 
-1) master qui contient la version frontend la plus avancée avec 10 thèmes disponibles.
-2) Without_Themes qui contient la version originale du frontend sans possibilité de personnaliser le thème.
-
 # Ensemble des composants et versions utilisées : 
 
 ## Composants principaux : 
